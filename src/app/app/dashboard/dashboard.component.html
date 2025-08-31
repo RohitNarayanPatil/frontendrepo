@@ -1,0 +1,13 @@
+<div class="layout">
+  <aside class="sidebar">
+    <h3>MEAN Dashboard</h3>
+    <nav>
+      <a routerLink="users">RBAC (Users)</a>
+      <a routerLink="reports">Reports</a>
+    </nav>
+    <button (click)="logout()">Logout</button>
+  </aside>
+  <main class="content">
+    <router-outlet></router-outlet>
+  </main>
+</div>

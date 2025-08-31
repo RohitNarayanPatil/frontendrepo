@@ -1,0 +1,11 @@
+<h3>Reports</h3>
+
+<div *ngIf="loading" class="loading">Loading reports...</div>
+
+<ul *ngIf="!loading && reports.length" class="report-list">
+  <li *ngFor="let r of reports">
+    {{ r.name }} — ₹{{ r.amount }}
+  </li>
+</ul>
+
+<p *ngIf="!loading && !reports.length" class="empty">No reports.</p>

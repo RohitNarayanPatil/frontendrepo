@@ -1,0 +1,11 @@
+<h3>Users</h3>
+
+<div *ngIf="loading" class="loading">Loading users...</div>
+
+<ul *ngIf="!loading && users.length" class="user-list">
+  <li *ngFor="let u of users">
+    {{ u.name }} — {{ u.email }} — <b>{{ u.role }}</b>
+  </li>
+</ul>
+
+<p *ngIf="!loading && !users.length" class="empty">No users found.</p>
